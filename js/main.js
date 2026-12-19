@@ -2,12 +2,6 @@
   "use strict";
 
   /* ---------------------------------------------------------
-     Theme — the site is dark-only now (set once via
-     data-theme="dark" on <html> and baked into the CSS
-     variables). No toggle, no light mode, nothing to switch.
-  --------------------------------------------------------- */
-
-  /* ---------------------------------------------------------
      Mobile nav toggle
   --------------------------------------------------------- */
   const navToggle = document.getElementById("navToggle");
